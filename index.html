@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vishal weds Kunika | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+  font-family:'Poppins', sans-serif;
+  background:#0f0f0f;
+  color:#fff;
+}
+
+.hero {
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+  url('https://images.unsplash.com/photo-1523438885200-e635ba2c371e') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.hero h1 {
+  font-family:'Playfair Display', serif;
+  font-size:3.8rem;
+  letter-spacing:2px;
+}
+.hero p {
+  margin-top:12px;
+  font-size:1.2rem;
+  letter-spacing:3px;
+}
+
+.section {
+  padding:80px 20px;
+  max-width:1000px;
+  margin:auto;
+  text-align:center;
+}
+.section h2 {
+  font-family:'Playfair Display', serif;
+  font-size:2.6rem;
+  margin-bottom:20px;
+}
+.section p {
+  font-size:1.05rem;
+  opacity:.9;
+  line-height:1.8;
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+  gap:30px;
+  margin-top:40px;
+}
+.card {
+  background:#1a1a1a;
+  padding:30px;
+  border-radius:14px;
+}
+.card h3 {margin-bottom:10px; font-weight:500;}
+
+.timeline {
+  text-align:left;
+  margin-top:30px;
+}
+.timeline p {
+  padding:6px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.btn {
+  display:inline-block;
+  margin-top:40px;
+  padding:14px 42px;
+  background:#caa75f;
+  color:#000;
+  text-decoration:none;
+  font-weight:500;
+  border-radius:40px;
+}
+
+.footer {
+  padding:40px 20px;
+  text-align:center;
+  font-size:.9rem;
+  opacity:.7;
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div>
+    <p>WE ARE GETTING MARRIED</p>
+    <h1>Vishal & Kunika</h1>
+    <p>Tuesday · 10 February 2026</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>With Blessings</h2>
+  <p>
+    <strong>Groom's Side</strong><br>
+    Smt. Indra Jaiman & Late Sh. Anil Jaiman<br>
+    Grandson of Late Smt. Kiran Devi & Late Sh. Shiv Prasad Jaiman
+  </p>
+  <br>
+  <p>
+    <strong>Bride's Side</strong><br>
+    Daughter of Smt. Rama & Sh. Kaushal Sharma
+  </p>
+</section>
+
+<section class="section">
+  <h2>Wedding Programme</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Sunday · 8 Feb 2026</h3>
+      <div class="timeline">
+        <p>Ganesh Nimantran — 9:30 AM</p>
+        <p>Haldi / Mehendi — 12:00 PM</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Monday · 9 Feb 2026</h3>
+      <div class="timeline">
+        <p>Chaak — 11:30 AM</p>
+        <p>Lunch — 2:00 PM</p>
+        <p>Bhaat — 3:30 PM</p>
+        <p>Nikasi — 8:00 PM</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Tuesday · 10 Feb 2026</h3>
+      <div class="timeline">
+        <p>Lagan Sagai — 11:30 AM</p>
+        <p>Departure of Barat — 5:30 PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Wedding Venue</h2>
+  <p>
+    R.G. Avenue<br>
+    Rohta Road, New Suraksha Vihar<br>
+    Agra
+  </p>
+  <a class="btn" href="https://maps.google.com">View on Map</a>
+</section>
+
+<footer class="footer">
+  <p>With Love & Blessings ✨</p>
+</footer>
+
+</body>
+</html>
